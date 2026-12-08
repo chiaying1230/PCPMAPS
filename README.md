@@ -18,8 +18,15 @@
 2. 在「文字版」和「訪談資訊」裡填寫內容。
 3. 按「儲存成新檔案」，之後打開下載的 HTML 檔繼續編輯。
 
+## 範例：小航的 MAPS（去識別化）
+
+- 一般版：https://chiaying1230.github.io/PCPMAPS/xiaohang.html
+- 全螢幕地圖：https://chiaying1230.github.io/PCPMAPS/xiaohang-full.html
+
+「小航」是化名，受訪者的真實姓名與學校名稱已經移除。
+
 ## 隱私提醒
 
-這個網站是公開的，所以這裡只放空白範本。**請不要把填了真實訪談內容的檔案上傳到這個 repository。**
+這個網站是公開的。除了上面的去識別化範例，**請不要把填了真實訪談內容的檔案上傳到這個 repository。**
 
 用編輯模式填寫的內容只會下載到你自己的電腦，不會上傳到 GitHub。
